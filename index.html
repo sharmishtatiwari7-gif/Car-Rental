@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarRental - Book Your Dream Car</title>
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('hero-car.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 { margin: 0; font-size: 28px; }
+        .hero p { font-size: 14px; color: #ccc; margin: 10px 0; }
+
+        .btn-orange {
+            background-color: #ffa500;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 4px;
+            text-decoration: none;
+        }
+
+        /* Grid Container */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        /* Car Card Styling */
+        .car-card {
+            background: white;
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            padding-bottom: 20px;
+            transition: transform 0.3s;
+        }
+
+        .car-card:hover { transform: translateY(-5px); }
+
+        .car-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .car-card h3 { margin: 15px 0 5px; font-size: 18px; }
+        .car-card p { color: #666; font-size: 14px; margin-bottom: 15px; }
+
+        .btn-black {
+            background-color: #000;
+            color: white;
+            border: none;
+            padding: 8px 25px;
+            cursor: pointer;
+            font-size: 12px;
+            border-radius: 2px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #000;
+            color: #fff;
+            padding: 30px 0;
+            text-align: center;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>CarRental</header>
+
+    <section class="hero">
+        <h2>Book Your Dream Car</h2>
+        <p>Luxury | Comfort | Affordable</p>
+        <a href="#" class="btn-orange">Book Now</a>
+    </section>
+
+    <div class="container">
+        <div class="car-card">
+            <img src="bmw.jpg" alt="BMW">
+            <h3>BMW</h3>
+            <p>₹5000 / day</p>
+            <button class="btn-black">Book</button>
+        </div>
+
+        <div class="car-card">
+            <img src="audi.jpg" alt="Audi">
+            <h3>Audi</h3>
+            <p>₹4500 / day</p>
+            <button class="btn-black">Book</button>
+        </div>
+
+        <div class="car-card">
+            <img src="mercedes.jpg" alt="Mercedes">
+            <h3>Mercedes</h3>
+            <p>₹6000 / day</p>
+            <button class="btn-black">Book</button>
+        </div>
+
+        <div class="car-card">
+            <img src="fortuner.jpg" alt="Fortuner">
+            <h3>Fortuner</h3>
+            <p>₹4000 / day</p>
+            <button class="btn-black">Book</button>
+        </div>
+
+        <div class="car-card">
+            <img src="mustang.jpg" alt="Mustang">
+            <h3>Mustang</h3>
+            <p>₹7000 / day</p>
+            <button class="btn-black">Book</button>
+        </div>
+
+        <div class="car-card">
+            <img src="thar.jpg" alt="Thar">
+            <h3>Thar</h3>
+            <p>₹3500 / day</p>
+            <button class="btn-black">Book</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 CarRental | All Rights Reserved</p>
+        <p>Contact: carrental@email.com</p>
+    </footer>
+
+</body>
+</html>
